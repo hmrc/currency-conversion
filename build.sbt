@@ -2,6 +2,7 @@ val appName = "currency-conversion"
 
 ThisBuild / majorVersion := 1
 ThisBuild / scalaVersion := "3.5.1"
+ThisBuild / dependencyOverrides ++= AppDependencies.overrides
 
 lazy val microservice = Project(appName, file("."))
   .enablePlugins(PlayScala, SbtDistributablesPlugin)
